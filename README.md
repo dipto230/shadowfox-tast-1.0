@@ -1,7 +1,7 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/<dipto230>/<shadowfox-tast-1.0>/main/banner.png" alt="Image Detection Project" width="800"/>
+  <img src="https://raw.githubusercontent.com/dipto230/ShadowFox-task-1.0/main/banner.png" alt="Image Detection Project" width="800"/>
 </p>
+
 
 # 🖼️ Image Detection Project
 
