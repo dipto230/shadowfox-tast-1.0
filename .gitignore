@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+.env/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Checkpoints (ML)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Data (large files)
+data/
+*.zip
+*.tar.gz
+*.csv
+*.h5
+*.npy
+
+# Logs
+logs/
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Misc
+*.bak
+*.tmp

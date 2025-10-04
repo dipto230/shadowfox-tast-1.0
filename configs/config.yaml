@@ -1,0 +1,32 @@
+# configs/config.yaml
+
+# Paths
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  train_dir: data/processed/train
+  val_dir: data/processed/val
+  logs_dir: logs
+  checkpoints_dir: checkpoints
+
+# Model
+model:
+  name: resnet34        # timm model name
+  pretrained: true
+  num_classes: 4
+
+# Training
+training:
+  epochs: 2
+  batch_size: 16
+  learning_rate: 0.001
+  device: cuda          # or cpu
+
+# Augmentation
+augmentation:
+  train: true
+  horizontal_flip: true
+  random_brightness_contrast: true
+
+# Misc
+seed: 42
